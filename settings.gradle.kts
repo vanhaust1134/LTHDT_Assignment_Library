@@ -1,0 +1,1 @@
+rootProject.name = "LTHDT_Assignment_Library"
